@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage";
 import About from "./pages/About";
 import Service from "./pages/Service";
-import Gallery from "./pages/Gallery";
+import Gallery from "./pages/GalleryPage";
 import Blog from "./pages/Blog";
 import Contact from "./pages/Contact";
 import Layout from "./layouts/Layout";

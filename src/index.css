@@ -1,1 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
 
+@theme{
+    --color-primary: #150303;
+    --color-secondary: #fb0000;
+    --color-icon: rgba(255, 255, 255, 0.6);
+    --font-chivo: 'Chivo', sans-serif;
+}
+
+#root{
+    font-family: "open sans", sans-serif;
+    font-style: normal;
+    font-optical-sizing: auto;
+}

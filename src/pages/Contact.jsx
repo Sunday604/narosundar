@@ -1,10 +1,13 @@
-function Contact() {
+import Contact from "../components/contact";
+import ContactHeader from "../components/ContactHeader";
+
+function ContactPage() {
   return (
     <div>
-      <h1>Contact Us</h1>
-      <p>If you have any questions or inquiries, feel free to reach out!</p>
+      <ContactHeader />
+      <Contact />
     </div>
-
-  )
+  );
 }
-export default Contact
+
+export default ContactPage;
